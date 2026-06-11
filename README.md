@@ -1,5 +1,6 @@
 #  Dashboard de Performance de Vendas e Devoluções
 
+![Dashboard](dashboard.png)
 
 ## 📌 Sobre o Projeto
 
