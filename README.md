@@ -1,8 +1,8 @@
-#  Dashboard de Performance de Vendas e Devoluções
+#  Dashboard de Performance de vendas e devoluções
 
 ![Dashboard](dashboard.png)
 
-## 📌 Sobre o Projeto
+## Sobre o Projeto
 
 Este projeto foi desenvolvido em Power BI com o objetivo de analisar o desempenho de vendas, devoluções e comportamento dos consumidores em um marketplace global.
 
@@ -10,7 +10,7 @@ Este projeto foi desenvolvido em Power BI com o objetivo de analisar o desempenh
 
 
 
-## 🎯 Objetivo
+## Objetivo
 
 Simular um cenário de Business Intelligence para monitorar indicadores de vendas e apoiar a tomada de decisão baseada em dados.
 
@@ -38,7 +38,7 @@ O dashboard permite acompanhar:
 
 
 
-## 🔍 Principais Insights
+## Principais insights
 
 ### Receita ao longo do tempo
 
@@ -46,11 +46,11 @@ A receita apresentou crescimento entre 2022 e 2024, seguido de uma redução em 
 
 ### Categorias mais relevantes
 
-A categoria **Electronics** concentrou a maior parcela da receita, seguida por Home & Kitchen e Apparel.
+A categoria **Electronicos** concentrou a maior parcela da receita, seguida por Home & Kitchen e Apparel.
 
 ### Perfil dos consumidores
 
-As faixas etárias Adult e Teenagers apresentaram participação significativa no faturamento, sugerindo oportunidades para estratégias de segmentação.
+As faixas etárias Adultos e Adolescentes apresentaram participação significativa no faturamento, sugerindo oportunidades para estratégias de segmentação.
 
 ### Produtos com maior receita
 
@@ -68,7 +68,7 @@ A categoria Electronics também apresentou o maior volume de devoluções, demon
 
 
 
-## 🛠️ Ferramentas Utilizadas
+## Ferramentas Utilizadas
 
 * Power BI
 * Power Query
@@ -77,7 +77,7 @@ A categoria Electronics também apresentou o maior volume de devoluções, demon
 * Business Intelligence
 
 
-## 📚 Habilidades Demonstradas
+## Habilidades Demonstradas
 
 * Limpeza e tratamento de dados
 * Modelagem de dados
@@ -87,7 +87,7 @@ A categoria Electronics também apresentou o maior volume de devoluções, demon
 * Desenvolvimento de dashboards executivos
 
 
-## 👩‍💻 Autora
+## Autora
 
 **Fabiola Gremski Mika**
 
