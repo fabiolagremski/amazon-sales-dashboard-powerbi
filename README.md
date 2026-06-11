@@ -1,14 +1,13 @@
-# 📊 Dashboard de Performance de Vendas e Devoluções
+#  Dashboard de Performance de Vendas e Devoluções
 
-![Dashboard](dashboard.png)
 
 ## 📌 Sobre o Projeto
 
 Este projeto foi desenvolvido em Power BI com o objetivo de analisar o desempenho de vendas, devoluções e comportamento dos consumidores em um marketplace global.
 
-⚠️ **Importante:** Os dados utilizados são fictícios e foram empregados exclusivamente para fins educacionais do curso de Cientista de Dados e de portfólio. As análises apresentadas não representam dados reais da Amazon.
+**Importante:** Os dados utilizados são fictícios e foram empregados exclusivamente para fins educacionais do curso de Cientista de Dados e de portfólio. As análises apresentadas não representam dados reais da Amazon.
 
----
+
 
 ## 🎯 Objetivo
 
@@ -23,9 +22,9 @@ O dashboard permite acompanhar:
 * Devoluções
 * Cancelamentos
 
----
 
-## 📈 Principais Indicadores
+
+##  Principais Indicadores
 
 | Indicador | Valor |
 |------------|------------|
@@ -36,7 +35,7 @@ O dashboard permite acompanhar:
 | Avaliação Média | 2,99 |
 | Ticket Médio | R$ 745,08 |
 
----
+
 
 ## 🔍 Principais Insights
 
@@ -66,7 +65,7 @@ Entre os produtos com melhor desempenho destacam-se:
 
 A categoria Electronics também apresentou o maior volume de devoluções, demonstrando uma oportunidade de melhoria na experiência do cliente e na qualidade percebida dos produtos.
 
----
+
 
 ## 🛠️ Ferramentas Utilizadas
 
@@ -76,7 +75,6 @@ A categoria Electronics também apresentou o maior volume de devoluções, demon
 * Modelagem de Dados
 * Business Intelligence
 
----
 
 ## 📚 Habilidades Demonstradas
 
@@ -87,7 +85,6 @@ A categoria Electronics também apresentou o maior volume de devoluções, demon
 * Storytelling com dados
 * Desenvolvimento de dashboards executivos
 
----
 
 ## 👩‍💻 Autora
 
